@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+*.pyc
+.env
+ThetaTerminal/creds.txt
+ThetaTerminal/*.jar
+ThetaTerminal/lib/
